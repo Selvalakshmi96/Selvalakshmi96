@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**Selvalakshmi96/Selvalakshmi96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Selva! 👋
 
-Here are some ideas to get you started:
+### Technical Writer | Content Writer | SEO Content Specialist
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a professional writer with experience in creating clear, engaging, and user-focused content.
+
+### 💼 Professional Experience
+
+- **Technical Writer** – ChainSys India Pvt. Ltd. (2023–2024)
+- **Content Writer** – Netscribes India Pvt. Ltd. (2021–2022)
+
+### 🛠️ Skills
+
+- Technical Writing
+- Content Writing
+- SEO Content Writing
+- Product Descriptions
+- Documentation
+- Basic SQL
+- Research and Editing
+
+### 📂 Portfolio Projects
+
+- Technical Documentation Samples
+- SEO Blog Writing Samples
+- E-commerce Product Descriptions
+- User Guides and Tutorials
+
+### 🎓 Education
+
+- M.A. English Literature
+
+### 🤝 Let's Connect
+
+- LinkedIn: [Selvalakshmi M](http://www.linkedin.com/in/selvalakshmim2506631b2)
